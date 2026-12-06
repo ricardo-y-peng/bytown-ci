@@ -1,0 +1,3 @@
+Q1: because package builds image, before that the .py file used to build the image has to pass the test. If test fails, package will not execute.
+Q2: Continuous Delivery needs human confirmation, Continuous Deployment doesn't.
+Q3: jenkins is self-hosted and allows company to have more controll to CI/CD.
